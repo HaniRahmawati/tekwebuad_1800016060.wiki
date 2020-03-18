@@ -20,5 +20,5 @@ RAM : 4.00 GB
 2. Jalankan file msi yang sudah didownload.
 3. Ikuti petunjuk dan User Agreement. Dan tunggu sampai installasi selesai
 4. Sekarang kalian restart computer kalian agar node js dapat terinstall dengan sempurna
-#screenshot
 
+![](https://user-images.githubusercontent.com/62329250/76947776-b260e100-6938-11ea-8fa9-761a40e3336d.png)
