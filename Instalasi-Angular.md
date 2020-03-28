@@ -6,7 +6,7 @@
 3. kemudian masuk ke folder project yang telah kita buat pada langkah sebelumnya dengan perintah _cd my-app_ . lalu ketik perintah _ng serve_ .kemudian pada pada browser ketik localhost:4200 . 
 ![3](https://user-images.githubusercontent.com/62329250/77818358-49315880-7104-11ea-8e99-c0783e4b8e35.png)
 4. tampilannya akan seperti gambar dibawah ini.
-![4](https://user-images.githubusercontent.com/62329250/77818437-cbba1800-7104-11ea-84df-30bf49347e40.png)
+![4](https://user-images.githubusercontent.com/62329250/77818611-54858380-7106-11ea-9165-932410068fae.png)
 5. langkah selanjutnya adalah membuat file baru dengan nama halaman-utama.html dan isinya seperti ini.
 ![5](https://user-images.githubusercontent.com/62329250/77818467-2784a100-7105-11ea-9659-61a4cdb33c9e.PNG)
 6. taruh pada folder app dan ubah code file app.component.ts pada bagian templateURL menjadi nama file yang telah kita buat pada langkah ke-5 seperti ini.
