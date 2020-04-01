@@ -5,7 +5,7 @@
 3. Buka localhost:4200/home pada web browser anda maka Tampilannya akan seperti berikut.
 ![13](https://user-images.githubusercontent.com/62329250/78149758-9133e080-7460-11ea-8e95-9cf52e2355c2.png)
 4. Kemudian tambahkan _router link_ untuk membuat navigasi ke halaman home ataupun student.
-![14](https://user-images.githubusercontent.com/62329250/78149904-bfb1bb80-7460-11ea-821e-0a91dcd8a37b.png)
+![14](https://user-images.githubusercontent.com/62329250/78150685-d7d60a80-7461-11ea-9762-5e961e7f653e.png)
 5. Untuk halaman yang lain misalnya student buat secara manual dengan membuat folder baru dan mencopy isi folder home ke folder yang baru.
 ![15](https://user-images.githubusercontent.com/62329250/78150064-f7b8fe80-7460-11ea-8753-249a532c047d.png)
 6. Kemudian pada file home.component ubah menjadi HomeComponent StudentComponent seperti ini.
